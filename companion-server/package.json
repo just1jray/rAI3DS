@@ -13,8 +13,5 @@
   "devDependencies": {
     "@types/bun": "latest",
     "typescript": "^7.0.2"
-  },
-  "dependencies": {
-    "ws": "8.23.0"
   }
 }
